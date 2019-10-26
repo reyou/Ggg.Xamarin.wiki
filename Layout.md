@@ -1,3 +1,60 @@
+### XAML
+Xamarin.Forms elements are built using **Page**, **Layout**, and **View** classes.
+
+## Pages
+
+#### NavigationPage
+hierarchical drilldown menus
+
+#### TabbedPage
+tab menus
+
+#### MasterDetailPage
+making navigation drawers
+
+#### CarouselPage
+scrolling image pages
+
+#### ContentPage
+base class for creating custom pages
+
+## Layouts
+The layout's Content and/or Children properties contain other layouts and views.
+**Horizontal** and **vertical** alignment is set by the properties HorizontalOptions and
+VerticalOptions. Rows, columns, and cells within a layout can be padded with space,
+sized to expand to fill available space, or shrunk to fit their content.
+
+Xamarin.Forms layouts are derived from the View class, so everything contained in a page is actually **some form of a view**.
+
+#### StackLayout
+
+#### FlexLayout
+
+#### AbsoluteLayout
+
+#### RelativeLayout
+
+#### Grid
+
+#### ScrollView
+
+#### Frame
+
+#### ContentView
+
+##  Views
+Views are controls, the visible and interactive elements on a page. These range from
+the basic views like buttons, labels, and text boxes to the more advanced views like lists
+and navigation. 
+
+#### ListView
+
+#### Button
+
+#### DatePicker
+
+#### TableView
+
 ### Example (MainPage.xaml)
 ```
 <?xml version="1.0" encoding="utf-8" ?>
