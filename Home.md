@@ -1,1 +1,1 @@
-Welcome to the Ggg.Xamarin wiki!
+Static `Application.Current` property references the current application object anywhere in your app.
