@@ -24,21 +24,33 @@ The layout's Content and/or Children properties contain other layouts and views.
 VerticalOptions. Rows, columns, and cells within a layout can be padded with space,
 sized to expand to fill available space, or shrunk to fit their content.
 
+![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/absolute-layout-images/layouts.png#lightbox)
+
 Xamarin.Forms layouts are derived from the View class, so everything contained in a page is actually **some form of a view**.
 
 #### StackLayout
+Stacks child views vertically or horizontally.
 
 #### FlexLayout
+Wraps or stacks child views with justification, alignment, proportional growth, and ordering.
+
+![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/flex-layout-images/photowrapping-large.png#lightbox)
 
 #### AbsoluteLayout
+ Sets the child view’s location and size by using bounding rectangles or proportions to the overall layout.
+ ![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/absolute-layout-images/anchor-start.png)
 
 #### RelativeLayout
+Uses constraints that create relationships between the elements to define the location and size of child views
+![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/relative-layout-images/flag.png)
 
 #### Grid
 
 #### ScrollView
 
 #### Frame
+Draws a frame-like border around the container.
+![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/frame-images/frame-full.png#lightbox)
 
 #### ContentView
 
