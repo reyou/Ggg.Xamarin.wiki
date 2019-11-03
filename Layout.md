@@ -45,6 +45,12 @@ Uses constraints that create relationships between the elements to define the lo
 ![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/relative-layout-images/flag.png)
 
 #### Grid
+• **Auto** sizes the dimension of a row or column to its **content**.  
+• **Absolute** indicates a numeric dimension of the row or column. Using
+XAML the `GridUnitType.Absolute` is implied by the use of a numeric value.
+• **Star (*”) is the default setting**, which expands the dimension of a
+row or column into the space that **remains after** Absolutes and Autos
+have been allocated.
 
 #### ScrollView
 
