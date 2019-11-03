@@ -41,13 +41,17 @@ Wraps or stacks child views with justification, alignment, proportional growth, 
  ![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/absolute-layout-images/anchor-start.png)
 
 #### RelativeLayout
-Uses constraints that create relationships between the elements to define the location and size of child views
+Uses constraints that create relationships between the elements to define the location and size of child views.
+RelativeLayout is useful for apps that must present well on widely varying resolutions, such as on phones and tablets.
+
+RelativeLayout is **not optimized for speed**. Consider alternatives such as **Grid** or **FlexLayout**, particularly when building ViewCells. In these cases, try Grid instead.
+
 ![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/relative-layout-images/flag.png)
 
 #### Grid
 • **Auto** sizes the dimension of a row or column to its **content**.  
 • **Absolute** indicates a numeric dimension of the row or column. Using
-XAML the `GridUnitType.Absolute` is implied by the use of a numeric value.  
+XAML the `GridUnitType.Absolute` is implied by the use of a numeric value.
 • **Star (*”) is the default setting**, which expands the dimension of a
 row or column into the space that **remains after** Absolutes and Autos
 have been allocated.
@@ -59,6 +63,7 @@ Draws a frame-like border around the container.
 ![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/frame-images/frame-full.png#lightbox)
 
 #### ContentView
+The ContentView layout can act as a visual or virtual container class, like a custom control. ContentView is designed for reuse throughout your app. It’s also useful for providing quick padding or formatting around another view or layout.
 
 ##  Views
 Views are controls, the visible and interactive elements on a page. These range from
