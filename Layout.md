@@ -29,10 +29,12 @@ sized to expand to fill available space, or shrunk to fit their content.
 Xamarin.Forms layouts are derived from the View class, so everything contained in a page is actually **some form of a view**.
 
 #### StackLayout
-Stacks child views vertically or horizontally.
+Stacks child views vertically or horizontally. StackLayouts are the simplest layouts in Xamarin.Forms, great for
+easy pages and quick prototyping and wireframing.
 
 #### FlexLayout
 Wraps or stacks child views with justification, alignment, proportional growth, and ordering.
+FlexLayouts are the newest and most easy-to-use while also being one of the most versatile layouts.
 
 ![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/flex-layout-images/photowrapping-large.png#lightbox)
 
@@ -45,6 +47,8 @@ Uses constraints that create relationships between the elements to define the lo
 RelativeLayout is useful for apps that must present well on widely varying resolutions, such as on phones and tablets.
 
 RelativeLayout is **not optimized for speed**. Consider alternatives such as **Grid** or **FlexLayout**, particularly when building ViewCells. In these cases, try Grid instead.
+
+RelativeLayouts are useful when the task is simple and precise coordinates are on hand.
 
 ![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/relative-layout-images/flag.png)
 
